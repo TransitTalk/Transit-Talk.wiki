@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/TransitTalk/Transit-Talk/wiki)
 * [Join Our Slack](https://github.com/TransitTalk/Transit-Talk/wiki/Join-Our-Slack)
-* [Contributing](https://github.com/TransitTalk/Transit-Talk/blob/master/CONTRIBUTING.md)
+* [Developer Contributing Guide](https://github.com/TransitTalk/Transit-Talk/blob/master/CONTRIBUTING.md)
 * [Forking](https://github.com/TransitTalk/Transit-Talk/blob/master/README.md#creating-your-own-transit-talk-app)
 
 # App Overview
@@ -12,4 +12,5 @@
 
 # Templates
 
-* [Pull Request Template](https://raw.githubusercontent.com/ifmeorg/ifme/master/.github/PULL_REQUEST_TEMPLATE.md)
+* [Issue Template](https://github.com/TransitTalk/Transit-Talk/blob/master/docs/issue_template.md)
+* [Pull Request Template](https://github.com/TransitTalk/Transit-Talk/blob/master/docs/pull_request_template.md)

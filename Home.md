@@ -4,7 +4,10 @@ Transit Talk is a crowd-sourced issue reporting platform for public transit syst
 
 A live prototype site (based on information from Chicago's transit system, the CTA) can be found at [transit-talk.herokuapp.com](http://transit-talk.herokuapp.com/).
 
-**Read about the current state of  [here](https://github.com/TransitTalk/Transit-Talk/blob/master/CONTRIBUTING.md).**
+**Read about the current status of the project [here](https://github.com/TransitTalk/Transit-Talk/wiki/What-Transit-Talk-Already-Does).**
+
+**Read about the next changes we want to make to the project [here](https://github.com/TransitTalk/Transit-Talk/wiki/Features-We-Plan-to-Add-to-Transit-Talk).**
+
 **Read about how to contribute to Transit Talk as a developer [here](https://github.com/TransitTalk/Transit-Talk/blob/master/CONTRIBUTING.md).**
 
 

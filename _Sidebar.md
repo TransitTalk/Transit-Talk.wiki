@@ -7,7 +7,8 @@
 
 # App Overview
 
-* To be completed
+* [What Transit Talk Already Does](https://github.com/TransitTalk/Transit-Talk/wiki/What-Transit-Talk-Already-Does)
+* [Features We Plan to Add to Transit Talk](https://github.com/TransitTalk/Transit-Talk/wiki/Features-We-Plan-to-Add-to-Transit-Talk)
 
 # Templates
 
